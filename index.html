@@ -3,175 +3,189 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Valentine's Gala · February 13, 2027</title>
-<meta name="description" content="Valentine's Gala. Saturday, February 13, 2027, Richmond. Music, dancing, live art and candlelit dining. 19+.">
+<title>Valentine's Gala · February 13, 2027 · Richmond</title>
+<meta name="description" content="Valentine's Gala. Saturday, February 13, 2027, Richmond. Dinner, dancing, live art and performance. 19+.">
 <meta property="og:title" content="Valentine's Gala · February 13, 2027">
-<meta property="og:description" content="Music, live art and candlelit dining. Tickets from $55.">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath fill='%237A2630' d='M12 21s-8-5.2-8-11a4.5 4.5 0 0 1 8-2.8A4.5 4.5 0 0 1 20 10c0 5.8-8 11-8 11z'/%3E%3C/svg%3E">
+<meta property="og:description" content="Dinner, dancing, live art and performance in Richmond. Tickets from $55.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath fill='%23C8202F' d='M12 21s-8-5.2-8-11a4.5 4.5 0 0 1 8-2.8A4.5 4.5 0 0 1 20 10c0 5.8-8 11-8 11z'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500&family=Karla:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
-:root{--bg:#120708;--panel:#1A0A0D;--line:#33141A;--ink:#F4EAE2;--muted:#BFA69B;--gold:#E2C28C;--wine:#7A2630;--cream:#F6EDE5}
+:root{--bg:#F3D5D1;--red:#B81D2C;--red-soft:rgba(184,29,44,.35);--ink:#B81D2C}
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
-body{margin:0;background:var(--bg);color:var(--ink);font:400 16px/1.6 Inter,system-ui,sans-serif;-webkit-font-smoothing:antialiased}
-a{color:var(--gold)}
-.wrap{max-width:1040px;margin:0 auto;padding:0 24px}
-.serif{font-family:"Cormorant Garamond",Georgia,serif;font-weight:600}
-.eyebrow{margin:0;font-size:12px;letter-spacing:.3em;text-transform:uppercase;color:var(--gold);font-weight:600}
-nav{border-bottom:1px solid var(--line)}
-nav .wrap{display:flex;justify-content:space-between;align-items:center;min-height:72px}
-nav .brand{font-size:22px;letter-spacing:.04em;color:#FFF7F0}
-.pill{display:inline-flex;align-items:center;justify-content:center;min-height:46px;padding:0 24px;border-radius:999px;text-decoration:none;font-weight:600;font-size:15px}
-.pill-line{border:1px solid var(--gold);color:var(--gold)}
-.pill-gold{background:var(--gold);color:#1A0A0C}
-.pill-wine{background:var(--wine);color:#FFF7F0;width:100%;min-height:54px;font-size:16px}
-header{background:repeating-linear-gradient(90deg,#280A0F 0 26px,#360E15 26px 52px);border-bottom:1px solid var(--line)}
-.hero{text-align:center;padding:120px 0 64px;display:flex;flex-direction:column;align-items:center;gap:22px}
-.hero h1{margin:0;font-size:clamp(56px,10vw,120px);line-height:.95;color:#FFF7F0}
-.hero p.lede{margin:0;font-size:19px;color:#E6D3C8}
-.facts{display:grid;grid-template-columns:repeat(4,1fr);border-top:1px solid #4A1A21;margin-top:8px}
-.facts div{padding:22px 16px;text-align:center}
-.facts div+div{border-left:1px solid #4A1A21}
-.facts small{display:block;font-size:11px;letter-spacing:.22em;text-transform:uppercase;color:var(--muted)}
-.facts span{font-size:16px;font-weight:500;color:#FFF7F0}
-section{padding:96px 0 0}
-h2{margin:8px 0 0;font-size:44px;line-height:1.1;color:#FFF7F0}
-.programme{margin:28px 0 0;padding:0;list-style:none;display:flex;flex-wrap:wrap;gap:12px}
-.programme li{padding:12px 20px;border:1px solid var(--line);border-radius:999px;background:var(--panel);font-size:15px}
-.reserve{display:grid;grid-template-columns:1.4fr 1fr;gap:28px;margin-top:32px;align-items:start}
-.opts{display:flex;flex-direction:column;gap:12px}
-.opt{width:100%;display:flex;justify-content:space-between;align-items:center;gap:16px;padding:22px 26px;border-radius:14px;background:var(--panel);border:1px solid var(--line);color:var(--ink);font:inherit;text-align:left}
-button.opt{cursor:pointer;border-style:dashed;border-color:#5A2229}
-button.opt[aria-pressed="true"]{border-style:solid;border-color:var(--gold);background:#2E0C12}
-.opt b{display:block;font-size:18px;font-weight:600;color:#FFF7F0}
-.opt .price{font-size:20px;font-weight:600;color:var(--gold);white-space:nowrap}
-.opt .tag{display:block;font-size:13px;color:var(--muted);text-align:right}
-.summary{padding:30px;border-radius:18px;background:var(--cream);color:#1A0A0C;display:flex;flex-direction:column;gap:16px}
-.summary .eyebrow{color:var(--wine)}
-.summary .name{margin:0;font-size:26px;line-height:1.2}
-.summary .total{display:flex;align-items:baseline;gap:8px;padding-bottom:16px;border-bottom:1px solid #DCC9BD}
-.summary .total .serif{font-size:60px;line-height:1;color:var(--wine)}
-.summary .total span{font-size:14px;color:#5A3B3F}
-.summary .fine{margin:0;font-size:13px;color:#5A3B3F}
-.summary .fine a{color:var(--wine)}
-.policies{margin-top:28px;border-top:1px solid var(--line)}
-.policy{display:grid;grid-template-columns:200px 1fr;gap:24px;padding:22px 0;border-bottom:1px solid var(--line)}
-.policy h3{margin:0;font-size:15px;font-weight:600;color:#FFF7F0}
-.policy p{margin:0;font-size:15px;color:var(--muted)}
-details{margin-top:10px;font-size:14px;color:var(--muted)}
-summary{cursor:pointer;color:var(--gold)}
-table{margin-top:10px;border-collapse:collapse;font-size:14px}
-td,th{padding:6px 18px 6px 0;text-align:left}
-th{font-weight:500;color:#FFF7F0}
-footer{margin-top:96px;border-top:1px solid var(--line)}
-footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px;padding:28px 24px;font-size:13px;color:#9C8379}
-@media (max-width:760px){
-.hero{padding:80px 0 48px}
-.facts{grid-template-columns:repeat(2,1fr)}
-.facts div:nth-child(3){border-left:0}
-.facts div:nth-child(n+3){border-top:1px solid #4A1A21}
-.reserve{grid-template-columns:1fr}
-.policy{grid-template-columns:1fr;gap:6px}
-h2{font-size:36px}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 16px/1.6 Karla,system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+a{color:var(--red)}
+.display{font-family:Cinzel,Georgia,serif;font-weight:400;text-transform:uppercase;letter-spacing:.01em;line-height:1.02}
+.small{font-size:12px;letter-spacing:.12em;text-transform:uppercase}
+.rule-list{display:flex;align-items:center;gap:0;margin:0;padding:0;list-style:none}
+.rule-list li+li{border-left:1px solid var(--red);margin-left:10px;padding-left:10px}
+.rule-list a{text-decoration:none}
+
+/* top bar */
+.top{position:fixed;inset:0 0 auto 0;z-index:10;display:grid;grid-template-columns:1fr auto 1fr;align-items:start;padding:24px 28px;pointer-events:none}
+.top>*{pointer-events:auto}
+.top .right{justify-self:end}
+.progress{position:fixed;top:0;right:0;width:6px;height:0;background:var(--red);z-index:11}
+
+/* hero */
+.hero{min-height:100vh;min-height:100svh;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:120px 24px 160px;position:relative}
+.hero h1{margin:0;font-size:clamp(40px,7.2vw,104px)}
+.hero h1 .line{display:block;overflow:hidden}
+.hero h1 .w{display:inline-block;transform:translateY(110%);animation:rise .9s cubic-bezier(.2,.7,.2,1) forwards}
+@keyframes rise{to{transform:none}}
+.hero .meta{margin-top:36px;flex-wrap:wrap;justify-content:center;row-gap:8px}
+.badge{position:absolute;bottom:40px;left:50%;width:150px;height:150px;margin-left:-75px;display:block;text-decoration:none}
+.badge svg{width:100%;height:100%;animation:spin 18s linear infinite}
+.badge span{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;font-size:12px;letter-spacing:.14em;text-transform:uppercase}
+@keyframes spin{to{transform:rotate(360deg)}}
+
+/* marquee */
+.marquee{border-top:1px solid var(--red);border-bottom:1px solid var(--red);overflow:hidden;white-space:nowrap;padding:18px 0}
+.marquee .track{display:inline-flex;animation:slide 40s linear infinite}
+.marquee span{font-family:Cinzel,Georgia,serif;text-transform:uppercase;font-size:clamp(22px,3vw,34px);padding:0 28px}
+.marquee span::after{content:"♥";font-size:.5em;vertical-align:middle;margin-left:56px}
+@keyframes slide{to{transform:translateX(-50%)}}
+
+/* sections */
+.wrap{max-width:1180px;margin:0 auto;padding:0 28px}
+section.wrap{padding:140px 28px 0}
+.intro{max-width:760px;margin:0 auto;text-align:center;font-size:clamp(20px,2.2vw,26px);line-height:1.45}
+h2.display{margin:0 0 56px;text-align:center;font-size:clamp(36px,5.4vw,72px)}
+
+/* reserve */
+.reserve{display:grid;grid-template-columns:1.3fr 1fr;gap:56px;align-items:start}
+.row{display:flex;justify-content:space-between;align-items:center;gap:16px;padding:26px 0;border-top:1px solid var(--red);width:100%;background:none;border-left:0;border-right:0;border-bottom:0;color:var(--red);font:inherit;text-align:left}
+.rows .row:last-child{border-bottom:1px solid var(--red)}
+.row .name{font-family:Cinzel,Georgia,serif;text-transform:uppercase;font-size:clamp(20px,2.2vw,28px);line-height:1.1}
+.row .price{font-size:18px;white-space:nowrap;display:flex;align-items:center;gap:14px}
+button.row{cursor:pointer}
+.dot{width:22px;height:22px;border:1px solid var(--red);border-radius:50%;display:inline-block;position:relative}
+button.row[aria-pressed="true"] .dot::after{content:"";position:absolute;inset:4px;border-radius:50%;background:var(--red)}
+.summary{border:1px solid var(--red);padding:36px;display:flex;flex-direction:column;gap:18px;position:sticky;top:96px}
+.summary .total{font-family:Cinzel,Georgia,serif;font-size:72px;line-height:1}
+.summary .label{font-family:Cinzel,Georgia,serif;text-transform:uppercase;font-size:20px;line-height:1.25}
+.cta{display:flex;align-items:center;justify-content:center;min-height:58px;background:var(--red);color:var(--bg);text-decoration:none;font-size:13px;letter-spacing:.18em;text-transform:uppercase;font-weight:600;transition:opacity .2s}
+.cta:hover{opacity:.85}
+
+/* policies */
+.policies{display:grid;grid-template-columns:repeat(4,1fr);gap:40px;border-top:1px solid var(--red);padding-top:40px}
+.policies h3{margin:0 0 10px;font-size:12px;letter-spacing:.14em;text-transform:uppercase;font-weight:600}
+.policies p{margin:0;font-size:15px}
+details{margin-top:12px;font-size:14px}
+summary{cursor:pointer;text-decoration:underline}
+table{margin-top:8px;border-collapse:collapse}
+td,th{padding:4px 14px 4px 0;text-align:left;font-weight:400}
+
+/* footer */
+footer{margin-top:160px}
+footer .marquee span{font-size:clamp(40px,7vw,96px)}
+.foot{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;padding:28px}
+
+.reveal{opacity:0;transform:translateY(24px);transition:opacity .9s ease,transform .9s ease}
+.reveal.in{opacity:1;transform:none}
+
+@media (max-width:820px){
+.top{grid-template-columns:1fr auto;padding:18px 20px}
+.top .mid{display:none}
+.reserve{grid-template-columns:1fr;gap:40px}
+.summary{position:static}
+.policies{grid-template-columns:1fr 1fr}
+.badge{width:120px;height:120px;margin-left:-60px}
+}
+@media (max-width:520px){.policies{grid-template-columns:1fr}}
+@media (prefers-reduced-motion:reduce){
+.hero h1 .w{animation:none;transform:none}.badge svg,.marquee .track{animation:none}.reveal{opacity:1;transform:none;transition:none}html{scroll-behavior:auto}
 }
 </style>
 </head>
 <body>
+<div class="progress" id="progress"></div>
 
-<nav><div class="wrap">
-<span class="brand serif">Valentine's Gala</span>
-<a class="pill pill-line" href="#reserve">Tickets</a>
-</div></nav>
+<header class="top small">
+<ul class="rule-list"><li>Feb 13</li><li>Richmond</li></ul>
+<ul class="rule-list mid"><li><a href="#programme">Programme</a></li><li><a href="#reserve">Tickets</a></li><li><a href="#policies">Policies</a></li></ul>
+<a class="right" href="#reserve" style="text-decoration:none">Valentine's Gala</a>
+</header>
 
-<header><div class="wrap">
-<div class="hero">
-<p class="eyebrow">Saturday · February 13, 2027</p>
-<h1 class="serif">Valentine's Gala</h1>
-<p class="lede">Music, dancing, live art and candlelit dining in Richmond.</p>
-<a class="pill pill-gold" href="#reserve">Reserve · from $55</a>
-</div>
-<div class="facts">
-<div><small>Date</small><span>Feb 13, 2027</span></div>
-<div><small>Doors</small><span>2:00 PM</span></div>
-<div><small>Location</small><span>Richmond · venue TBA</span></div>
-<div><small>Age</small><span>19+</span></div>
-</div>
-</div></header>
-
-<main class="wrap">
-
-<section id="programme">
-<p class="eyebrow">The programme</p>
-<h2 class="serif">Included with admission</h2>
-<ul class="programme">
-<li>Chocolate fountain</li><li>Matchmaking game show</li><li>Live painter</li><li>Live singer</li><li>Surprise performances</li><li>Dancing</li><li>Elegant décor</li><li>Photo booth</li>
-</ul>
+<main>
+<section class="hero" style="padding-top:120px">
+<h1 class="display">
+<span class="line"><span class="w" style="animation-delay:.1s">An</span> <span class="w" style="animation-delay:.18s">evening</span> <span class="w" style="animation-delay:.26s">in</span> <span class="w" style="animation-delay:.34s">red</span></span>
+<span class="line"><span class="w" style="animation-delay:.45s">on</span> <span class="w" style="animation-delay:.53s">the</span> <span class="w" style="animation-delay:.61s">eve</span> <span class="w" style="animation-delay:.69s">of</span></span>
+<span class="line"><span class="w" style="animation-delay:.8s">Valentine's</span> <span class="w" style="animation-delay:.88s">Day</span></span>
+</h1>
+<ul class="rule-list small meta"><li>Saturday, Feb 13, 2027</li><li>Doors 2:00 PM</li><li>Richmond · Venue TBA</li><li>19+</li></ul>
+<a class="badge" href="#reserve" aria-label="Reserve tickets">
+<svg viewBox="0 0 150 150" aria-hidden="true"><defs><path id="c" d="M75,75 m-60,0 a60,60 0 1,1 120,0 a60,60 0 1,1 -120,0"/></defs><text font-family="Karla" font-size="11" letter-spacing="3.2" fill="#B81D2C"><textPath href="#c">RESERVE · FROM $55 · RESERVE · FROM $55 · </textPath></text></svg>
+<span>Tickets</span>
+</a>
 </section>
 
-<section id="reserve">
-<p class="eyebrow">Tickets</p>
-<h2 class="serif">Reserve</h2>
-<div class="reserve">
-<div class="opts">
-<div class="opt"><b>General admission</b><span><span class="price">$55</span><span class="tag">Included</span></span></div>
-<button type="button" class="opt" id="dinner" aria-pressed="false"><b>Three-course dinner</b><span><span class="price">+$20</span><span class="tag" data-tag>Add</span></span></button>
-<button type="button" class="opt" id="drinks" aria-pressed="false"><b>Unlimited drinks</b><span><span class="price">+$20</span><span class="tag" data-tag>Add</span></span></button>
+<div class="marquee" aria-hidden="true"><div class="track">
+<span>Chocolate fountain</span><span>Matchmaking game show</span><span>Live painter</span><span>Live singer</span><span>Surprise performances</span><span>Dancing</span><span>Elegant décor</span><span>Photo booth</span>
+<span>Chocolate fountain</span><span>Matchmaking game show</span><span>Live painter</span><span>Live singer</span><span>Surprise performances</span><span>Dancing</span><span>Elegant décor</span><span>Photo booth</span>
+</div></div>
+
+<section id="programme" class="wrap">
+<p class="intro reveal">Candlelit dining, a matchmaking game show, live painting, a live singer and a few surprises, set against red velvet and roses.</p>
+<p class="visually-hidden" style="position:absolute;left:-9999px">Included with admission: chocolate fountain, matchmaking game show, live painter, live singer, surprise performances, dancing, elegant décor, photo booth.</p>
+</section>
+
+<section id="reserve" class="wrap">
+<h2 class="display reveal">Reserve</h2>
+<div class="reserve reveal">
+<div class="rows">
+<div class="row"><span class="name">General admission</span><span class="price">$55</span></div>
+<button type="button" class="row" id="dinner" aria-pressed="false"><span class="name">Three-course dinner</span><span class="price">+$20 <span class="dot"></span></span></button>
+<button type="button" class="row" id="drinks" aria-pressed="false"><span class="name">Unlimited drinks</span><span class="price">+$20 <span class="dot"></span></span></button>
 </div>
 <aside class="summary">
-<p class="eyebrow">Your reservation</p>
-<p class="name serif" id="name">General admission</p>
-<div class="total"><span class="serif" id="total">$55</span><span>CAD per guest</span></div>
-<a class="pill pill-wine" id="buy" href="https://book.stripe.com/test_4gM28tcd89Kn7pl0yt8IU00">Checkout</a>
-<p class="fine">19+ · ID required · Refunds within 24 hours, less processing fees · <a href="#policies">Policies</a></p>
+<span class="small">Your reservation</span>
+<span class="label" id="name">General admission</span>
+<span class="total" id="total">$55</span>
+<span class="small">CAD per guest</span>
+<a class="cta" id="buy" href="https://book.stripe.com/test_4gM28tcd89Kn7pl0yt8IU00">Checkout</a>
+<span style="font-size:13px">19+ · ID at the door · Refunds within 24 hours, less processing fees</span>
 </aside>
 </div>
 </section>
 
-<section id="policies">
-<p class="eyebrow">Terms</p>
-<h2 class="serif">Policies</h2>
-<div class="policies">
-<div class="policy"><h3>Refunds</h3><div><p>Requests accepted within 24 hours of purchase at [CONTACT EMAIL]. Thereafter, tickets are final. Refunds are issued less card processing fees.</p>
-<details><summary>Estimated refund amounts</summary>
-<table><tr><th>Ticket</th><th>Fee</th><th>Refund</th></tr>
-<tr><td>$55</td><td>$1.90</td><td>$53.10</td></tr>
-<tr><td>$75</td><td>$2.48</td><td>$72.52</td></tr>
-<tr><td>$95</td><td>$3.06</td><td>$91.94</td></tr></table>
-<p style="margin-top:8px">Based on 2.9% + $0.30 per order. International cards may differ.</p>
-</details></div></div>
-<div class="policy"><h3>Age</h3><p>Strictly 19+. Valid photo ID is checked at the door. Guests under 19 will be refused entry; their tickets are non-refundable.</p></div>
-<div class="policy"><h3>Location</h3><p>Richmond, BC. The exact venue will be announced to ticket holders and posted here.</p></div>
-<div class="policy"><h3>Dinner</h3><p>Seating is limited and closes once allocated.</p></div>
+<section id="policies" class="wrap">
+<h2 class="display reveal">Policies</h2>
+<div class="policies reveal">
+<div><h3>Refunds</h3><p>Within 24 hours of purchase at [CONTACT EMAIL]. Thereafter, tickets are final. Refunds are issued less card processing fees.</p>
+<details><summary>Estimated amounts</summary><table><tr><th>$55</th><td>fee $1.90</td><td>refund $53.10</td></tr><tr><th>$75</th><td>fee $2.48</td><td>refund $72.52</td></tr><tr><th>$95</th><td>fee $3.06</td><td>refund $91.94</td></tr></table><p style="margin-top:6px;font-size:13px">2.9% + $0.30 per order. International cards may differ.</p></details></div>
+<div><h3>Age</h3><p>Strictly 19+. Valid photo ID is checked at the door. Guests under 19 will be refused entry; their tickets are non-refundable.</p></div>
+<div><h3>Location</h3><p>Richmond, BC. The venue will be announced to ticket holders and posted here.</p></div>
+<div><h3>Dinner</h3><p>Seating is limited and closes once allocated.</p></div>
 </div>
 </section>
-
 </main>
 
-<footer><div class="wrap">
-<span>Valentine's Gala · February 13, 2027</span>
-<span>[CONTACT EMAIL]</span>
-</div></footer>
+<footer>
+<div class="marquee" aria-hidden="true"><div class="track" style="animation-duration:28s">
+<span>Valentine's Gala</span><span>February 13</span><span>Richmond</span><span>Valentine's Gala</span><span>February 13</span><span>Richmond</span>
+<span>Valentine's Gala</span><span>February 13</span><span>Richmond</span><span>Valentine's Gala</span><span>February 13</span><span>Richmond</span>
+</div></div>
+<div class="foot small"><span>Valentine's Gala · 2027</span><span>[CONTACT EMAIL]</span></div>
+</footer>
 
 <script>
 (function(){
-  var links={
-    base:'https://book.stripe.com/test_4gM28tcd89Kn7pl0yt8IU00',
-    dinner:'https://buy.stripe.com/test_7sY28tdhc6ybbFB2GB8IU01',
-    drinks:'https://buy.stripe.com/test_3cI28t1yu5u7aBxa938IU03',
-    both:'https://buy.stripe.com/test_aFa4gB6SOf4HdNJ6WR8IU02'
-  };
-  var d=document.getElementById('dinner'), k=document.getElementById('drinks');
+  var links={base:'https://book.stripe.com/test_4gM28tcd89Kn7pl0yt8IU00',dinner:'https://buy.stripe.com/test_7sY28tdhc6ybbFB2GB8IU01',drinks:'https://buy.stripe.com/test_3cI28t1yu5u7aBxa938IU03',both:'https://buy.stripe.com/test_aFa4gB6SOf4HdNJ6WR8IU02'};
+  var d=document.getElementById('dinner'),k=document.getElementById('drinks');
   function on(b){return b.getAttribute('aria-pressed')==='true';}
-  function update(){
-    var a=on(d), b=on(k);
+  function update(){var a=on(d),b=on(k);
     document.getElementById('total').textContent='$'+(55+(a?20:0)+(b?20:0));
     document.getElementById('name').textContent=a&&b?'Admission, dinner & unlimited drinks':a?'Admission with dinner':b?'Admission with unlimited drinks':'General admission';
-    document.getElementById('buy').href=a&&b?links.both:a?links.dinner:b?links.drinks:links.base;
-    [d,k].forEach(function(x){x.querySelector('[data-tag]').textContent=on(x)?'Added':'Add';});
-  }
+    document.getElementById('buy').href=a&&b?links.both:a?links.dinner:b?links.drinks:links.base;}
   [d,k].forEach(function(x){x.addEventListener('click',function(){x.setAttribute('aria-pressed',on(x)?'false':'true');update();});});
+  var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}});},{threshold:.15});
+  document.querySelectorAll('.reveal').forEach(function(el){io.observe(el);});
+  var p=document.getElementById('progress');
+  window.addEventListener('scroll',function(){var h=document.documentElement;p.style.height=(h.scrollTop/(h.scrollHeight-h.clientHeight)*100)+'%';},{passive:true});
 })();
 </script>
 </body>
