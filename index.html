@@ -135,8 +135,11 @@ section.wrap{padding:96px 20px 0}
 .hero .meta li+li{border:0;margin:0;padding:0}
 .badge{bottom:36px}
 .marquee{padding:14px 0}
-.cupid{height:200vh}
-.cupid svg{width:76vw}
+.cupid{height:720px}
+.cupid .stage{height:400px;top:calc(50vh - 200px);top:calc(50svh - 200px)}
+.cupid svg{width:min(72vw,300px)}
+.cupid .caption{margin-top:20px}
+.cupid+section.wrap{padding-top:40px}
 .intro{font-size:20px}
 h2.display{margin-bottom:34px;font-size:40px}
 .row{padding:22px 0}
@@ -257,8 +260,9 @@ h2.display{margin-bottom:34px;font-size:40px}
   function clamp(x){return x<0?0:x>1?1:x;}
   function ease(x){return 1-Math.pow(1-x,3);}
   function scene(){
-    var r=sec.getBoundingClientRect(),span=sec.offsetHeight-window.innerHeight;
-    var p=reduce?1:clamp(-r.top/span);
+    var st=sec.firstElementChild,r=sec.getBoundingClientRect(),top0=parseFloat(getComputedStyle(st).top)||0,span=sec.offsetHeight-st.offsetHeight;
+    var start=top0>0?window.innerHeight*0.8:top0;
+    var p=reduce?1:clamp((start-r.top)/(start-top0+span));
     var draw=ease(clamp(p/0.5));
     hl.style.strokeDashoffset=L*(1-draw);
     var fly=clamp((p-0.55)/0.25);
