@@ -89,12 +89,11 @@ footer .marquee span{font-size:clamp(40px,7vw,96px)}
 .cupid{height:260vh;position:relative}
 .cupid .stage{position:sticky;top:0;height:100vh;height:100svh;display:flex;flex-direction:column;align-items:center;justify-content:center;overflow:hidden}
 .cupid svg{width:min(70vw,440px);height:auto;overflow:visible}
-.cupid .heart-line{fill:none;stroke:var(--ink);stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round}
+.cupid .heart-line{fill:none;stroke:var(--ink);stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
 .cupid .arrow line{stroke-linecap:round}
-.cupid .arrow .tip{fill:#F3DDA4;stroke:#9C7633;stroke-width:.8}
-.cupid .arrow .flet{fill:#C3142E;stroke:#F7E8C6;stroke-width:.7;stroke-linejoin:round}
-.cupid .spark path{fill:#F3DDA4}
-.cupid svg{filter:drop-shadow(0 0 24px rgba(195,20,46,.25))}
+.cupid .arrow .tip{fill:#C8A766;stroke:#6E5224;stroke-width:.8}
+.cupid .arrow .flet{fill:#3a050d;stroke:#C8A766;stroke-width:.7;stroke-linejoin:round}
+.cupid svg{filter:drop-shadow(0 18px 40px rgba(0,0,0,.6)) drop-shadow(0 0 30px rgba(120,8,26,.35))}
 .cupid .caption{margin-top:40px;font-size:clamp(22px,3vw,34px);opacity:0;transition:opacity .6s}
 .cupid .caption.on{opacity:1}
 
@@ -184,16 +183,14 @@ h2.display{margin-bottom:34px;font-size:40px}
 <div class="stage">
 <svg viewBox="0 0 200 200">
 <defs>
-<radialGradient id="hgrad" cx=".38" cy=".3" r=".8"><stop offset="0" stop-color="#ff5a6e"/><stop offset=".45" stop-color="#C3142E"/><stop offset="1" stop-color="#5c0613"/></radialGradient>
-<linearGradient id="agold" gradientUnits="userSpaceOnUse" x1="-150" y1="0" x2="130" y2="0"><stop offset="0" stop-color="#9C7633"/><stop offset=".5" stop-color="#F3DDA4"/><stop offset="1" stop-color="#B8924A"/></linearGradient>
+<radialGradient id="hgrad" cx=".35" cy=".28" r=".85"><stop offset="0" stop-color="#9E1328"/><stop offset=".5" stop-color="#5E0815"/><stop offset="1" stop-color="#240207"/></radialGradient><linearGradient id="hsheen" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F7E8C6" stop-opacity=".16"/><stop offset=".3" stop-color="#F7E8C6" stop-opacity="0"/></linearGradient>
+<linearGradient id="agold" gradientUnits="userSpaceOnUse" x1="-150" y1="0" x2="130" y2="0"><stop offset="0" stop-color="#6E5224"/><stop offset=".5" stop-color="#C8A766"/><stop offset="1" stop-color="#8A6A32"/></linearGradient>
 </defs>
 <g id="hb">
-<g id="spark" class="spark" style="opacity:0"><path d="M26 23 Q27.26 28.74 33 30 Q27.26 31.26 26 37 Q24.74 31.26 19 30 Q24.74 28.74 26 23 Z M182 27 Q183.62 34.38 191 36 Q183.62 37.62 182 45 Q180.38 37.62 173 36 Q180.38 34.38 182 27 Z M190 114 Q191.08 118.92 196 120 Q191.08 121.08 190 126 Q188.92 121.08 184 120 Q188.92 118.92 190 114 Z M14 123 Q14.9 127.1 19 128 Q14.9 128.9 14 133 Q13.1 128.9 9 128 Q13.1 127.1 14 123 Z M150 3 Q150.9 7.1 155 8 Q150.9 8.9 150 13 Q149.1 8.9 145 8 Q149.1 7.1 150 3 Z M48 174 Q49.08 178.92 54 180 Q49.08 181.08 48 186 Q46.92 181.08 42 180 Q46.92 178.92 48 174 Z M166 166 Q166.72 169.28 170 170 Q166.72 170.72 166 174 Q165.28 170.72 162 170 Q165.28 169.28 166 166 Z"/></g>
 <g id="hfill" style="opacity:0">
 <path d="M100 172 C60 146,18 112,20 70 C22 42,44 26,66 28 C82 30,94 40,100 54 C106 40,118 30,134 28 C156 26,178 42,180 70 C182 112,140 146,100 172 Z" fill="url(#hgrad)"/>
-<path d="M100 160 C66 138,32 108,33 72 C34 50,52 38,68 40 C82 42,93 52,100 66 C107 52,118 42,132 40 C148 38,166 50,167 72 C168 108,134 138,100 160 Z" fill="none" stroke="#F3DDA4" stroke-width=".9" stroke-dasharray="1.5 3" opacity=".7"/>
-<path d="M44 58 C48 44,62 38,74 42" fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round" opacity=".28"/>
-<circle cx="40" cy="74" r="2.6" fill="#fff" opacity=".35"/>
+<path d="M100 172 C60 146,18 112,20 70 C22 42,44 26,66 28 C82 30,94 40,100 54 C106 40,118 30,134 28 C156 26,178 42,180 70 C182 112,140 146,100 172 Z" fill="url(#hsheen)"/>
+<path d="M100 160 C66 138,32 108,33 72 C34 50,52 38,68 40 C82 42,93 52,100 66 C107 52,118 42,132 40 C148 38,166 50,167 72 C168 108,134 138,100 160 Z" fill="none" stroke="#B8924A" stroke-width=".6" opacity=".35"/>
 </g>
 <path class="heart-line" id="hline" d="M100 172 C60 146,18 112,20 70 C22 42,44 26,66 28 C82 30,94 40,100 54 C106 40,118 30,134 28 C156 26,178 42,180 70 C182 112,140 146,100 172"/>
 <g class="arrow" id="arrow">
@@ -281,7 +278,6 @@ h2.display{margin-bottom:34px;font-size:40px}
     ar.style.opacity=p<0.55?0:1;
     var hit=clamp((p-0.8)/0.12);
     hf.style.opacity=hit;
-    var sp=document.getElementById('spark');sp.style.opacity=hit;sp.setAttribute('transform','translate(100 100) scale('+(0.7+0.3*hit)+') translate(-100 -100)');
     var bump=Math.sin(Math.PI*clamp((p-0.8)/0.1))*0.08;
     hb.setAttribute('transform','translate(100 100) scale('+(1+bump)+') translate(-100 -100)');
     cap.classList.toggle('on',p>0.88);
