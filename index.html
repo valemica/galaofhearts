@@ -150,6 +150,35 @@ h2.display{margin-bottom:34px;font-size:40px}
 .policies{gap:28px;padding-top:30px}
 }
 @media (prefers-reduced-motion:reduce){.hero h1 .w{opacity:1;transform:none}}
+
+/* official ticket */
+.step{margin:0 0 18px;color:#C8A766}
+.row .num{font-family:Cinzel,Georgia,serif;color:#C8A766;font-size:18px;min-width:34px}
+.row .name{flex:1}
+.row .name em{display:block;font-family:Karla,system-ui,sans-serif;font-style:normal;text-transform:uppercase;letter-spacing:.14em;font-size:11px;opacity:.6;margin-top:8px}
+.dot{border-color:#C8A766}
+button.row[aria-pressed="true"] .dot::after{background:#C8A766}
+.ticket{position:sticky;top:96px;padding:44px 40px 36px;gap:0;background:radial-gradient(120% 80% at 50% 0%,rgba(150,12,34,.35),transparent 70%),#160709;border:1px solid #8A6A32;outline:1px solid rgba(200,167,102,.35);outline-offset:-9px;box-shadow:0 30px 60px rgba(0,0,0,.45);text-align:center}
+.ticket::before,.ticket::after{content:"";position:absolute;width:18px;height:18px;border:1px solid #C8A766;transform:rotate(45deg);top:-10px;left:calc(50% - 9px);background:var(--bg)}
+.ticket::after{top:auto;bottom:-10px}
+.t-head{display:flex;flex-direction:column;align-items:center;gap:10px}
+.t-head .small{color:#C8A766}
+.t-crest{width:28px;height:auto;fill:none;stroke:#C8A766;stroke-width:1.4}
+.t-title{font-family:Cinzel,Georgia,serif;text-transform:uppercase;font-size:clamp(24px,2.4vw,30px);line-height:1.1;letter-spacing:.04em}
+.t-sub{opacity:.75;font-size:11px;line-height:1.7}
+.t-rule{display:flex;align-items:center;margin:26px 0;height:1px;background:linear-gradient(90deg,transparent,#8A6A32,transparent);justify-content:center}
+.t-rule i{width:8px;height:8px;background:#C8A766;transform:rotate(45deg)}
+.t-line{display:flex;flex-direction:column;gap:10px}
+.t-total{display:flex;align-items:center;justify-content:center;gap:14px;margin:18px 0 4px}
+.t-total .small{text-align:left;opacity:.7;line-height:1.5}
+.ticket .total{font-size:76px}
+.t-perf{position:relative;height:1px;margin:28px -40px 28px;border-top:1px dashed rgba(200,167,102,.45)}
+.t-perf::before,.t-perf::after{content:"";position:absolute;top:-12px;width:24px;height:24px;border-radius:50%;background:var(--bg);border:1px solid #8A6A32}
+.t-perf::before{left:-13px;clip-path:inset(0 0 0 50%)}.t-perf::after{right:-13px;clip-path:inset(0 50% 0 0)}
+.ticket .cta{min-height:62px;font-size:14px;letter-spacing:.22em}
+.t-secure{margin-top:16px;opacity:.7;font-size:10.5px}
+.t-fine{margin-top:10px;font-size:12px;opacity:.6;line-height:1.6}
+@media (max-width:820px){.ticket{position:static;padding:40px 24px 30px}.t-perf{margin:24px -24px}.ticket .total{font-size:64px}.row .num{min-width:26px;font-size:16px}}
 </style>
 </head>
 <body>
@@ -210,17 +239,25 @@ h2.display{margin-bottom:34px;font-size:40px}
 <h2 class="display reveal">Reserve</h2>
 <div class="reserve reveal">
 <div class="rows">
-<div class="row"><span class="name">General admission</span><span class="price">$55</span></div>
-<button type="button" class="row" id="dinner" aria-pressed="false"><span class="name">Three-course dinner</span><span class="price">+$20 <span class="dot"></span></span></button>
-<button type="button" class="row" id="drinks" aria-pressed="false"><span class="name">Unlimited drinks</span><span class="price">+$20 <span class="dot"></span></span></button>
+<p class="small step">Select your evening</p>
+<div class="row"><span class="num">I</span><span class="name">General admission<em>Included with every ticket</em></span><span class="price">$55</span></div>
+<button type="button" class="row" id="dinner" aria-pressed="false"><span class="num">II</span><span class="name">Three-course dinner<em>Add-on · Limited seating</em></span><span class="price">+$20 <span class="dot"></span></span></button>
+<button type="button" class="row" id="drinks" aria-pressed="false"><span class="num">III</span><span class="name">Unlimited drinks<em>Add-on · 19+</em></span><span class="price">+$20 <span class="dot"></span></span></button>
 </div>
-<aside class="summary">
-<span class="small">Your reservation</span>
-<span class="label" id="name">General admission</span>
-<span class="total" id="total">$55</span>
-<span class="small">CAD per guest</span>
+<aside class="summary ticket">
+<div class="t-head">
+<svg class="t-crest" viewBox="0 0 40 36" aria-hidden="true"><path d="M20 34 C12 28,2 21,2 11 C2 5,7 1,12 1 C16 1,19 4,20 7 C21 4,24 1,28 1 C33 1,38 5,38 11 C38 21,28 28,20 34 Z"/></svg>
+<span class="small">Admit one</span>
+<span class="t-title">The Gala of Hearts</span>
+<span class="small t-sub">Saturday, February 13, 2027 · Doors 2:00 PM · Richmond, BC</span>
+</div>
+<div class="t-rule"><i></i></div>
+<div class="t-line"><span class="small">Your reservation</span><span class="label" id="name">General admission</span></div>
+<div class="t-total"><span class="total" id="total">$55</span><span class="small">CAD<br>per guest</span></div>
+<div class="t-perf" aria-hidden="true"></div>
 <a class="cta" id="buy" href="https://book.stripe.com/eVq8wRgu83Drfq90Dh4800a">Checkout</a>
-<span style="font-size:13px">19+ · ID at the door · Refunds within 24 hours, less processing fees</span>
+<span class="t-secure small">Secure payment by Stripe · Your receipt is your ticket</span>
+<span class="t-fine">19+ · Photo ID checked at the door · Refunds within 24 hours, less processing fees</span>
 </aside>
 </div>
 </section>
