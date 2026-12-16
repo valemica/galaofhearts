@@ -90,10 +90,11 @@ footer .marquee span{font-size:clamp(40px,7vw,96px)}
 .cupid .stage{position:sticky;top:0;height:100vh;height:100svh;display:flex;flex-direction:column;align-items:center;justify-content:center;overflow:hidden}
 .cupid svg{width:min(70vw,440px);height:auto;overflow:visible}
 .cupid .heart-line{fill:none;stroke:var(--ink);stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round}
-.cupid .heart-fill{fill:var(--accent);opacity:0}
-.cupid .arrow line{stroke:var(--ink);stroke-width:2.2;stroke-linecap:round}
-.cupid .arrow path{fill:none;stroke:var(--ink);stroke-width:2;stroke-linejoin:round;stroke-linecap:round}
-.cupid .arrow .tip{fill:var(--ink);stroke:none}
+.cupid .arrow line{stroke-linecap:round}
+.cupid .arrow .tip{fill:#F3DDA4;stroke:#9C7633;stroke-width:.8}
+.cupid .arrow .flet{fill:#C3142E;stroke:#F7E8C6;stroke-width:.7;stroke-linejoin:round}
+.cupid .spark path{fill:#F3DDA4}
+.cupid svg{filter:drop-shadow(0 0 24px rgba(195,20,46,.25))}
 .cupid .caption{margin-top:40px;font-size:clamp(22px,3vw,34px);opacity:0;transition:opacity .6s}
 .cupid .caption.on{opacity:1}
 
@@ -182,14 +183,24 @@ h2.display{margin-bottom:34px;font-size:40px}
 <section class="cupid" id="cupid" aria-hidden="true">
 <div class="stage">
 <svg viewBox="0 0 200 200">
+<defs>
+<radialGradient id="hgrad" cx=".38" cy=".3" r=".8"><stop offset="0" stop-color="#ff5a6e"/><stop offset=".45" stop-color="#C3142E"/><stop offset="1" stop-color="#5c0613"/></radialGradient>
+<linearGradient id="agold" gradientUnits="userSpaceOnUse" x1="-150" y1="0" x2="130" y2="0"><stop offset="0" stop-color="#9C7633"/><stop offset=".5" stop-color="#F3DDA4"/><stop offset="1" stop-color="#B8924A"/></linearGradient>
+</defs>
 <g id="hb">
-<g class="arrow" id="arrow">
-<line x1="-150" y1="0" x2="128" y2="0"/>
-<path class="tip" d="M142 0 L124 -7 L128 0 L124 7 Z"/>
-<path d="M-150 0 L-162 -9 M-142 0 L-154 -9 M-134 0 L-146 -9 M-150 0 L-162 9 M-142 0 L-154 9 M-134 0 L-146 9"/>
+<g id="spark" class="spark" style="opacity:0"><path d="M26 23 Q27.26 28.74 33 30 Q27.26 31.26 26 37 Q24.74 31.26 19 30 Q24.74 28.74 26 23 Z M182 27 Q183.62 34.38 191 36 Q183.62 37.62 182 45 Q180.38 37.62 173 36 Q180.38 34.38 182 27 Z M190 114 Q191.08 118.92 196 120 Q191.08 121.08 190 126 Q188.92 121.08 184 120 Q188.92 118.92 190 114 Z M14 123 Q14.9 127.1 19 128 Q14.9 128.9 14 133 Q13.1 128.9 9 128 Q13.1 127.1 14 123 Z M150 3 Q150.9 7.1 155 8 Q150.9 8.9 150 13 Q149.1 8.9 145 8 Q149.1 7.1 150 3 Z M48 174 Q49.08 178.92 54 180 Q49.08 181.08 48 186 Q46.92 181.08 42 180 Q46.92 178.92 48 174 Z M166 166 Q166.72 169.28 170 170 Q166.72 170.72 166 174 Q165.28 170.72 162 170 Q165.28 169.28 166 166 Z"/></g>
+<g id="hfill" style="opacity:0">
+<path d="M100 172 C60 146,18 112,20 70 C22 42,44 26,66 28 C82 30,94 40,100 54 C106 40,118 30,134 28 C156 26,178 42,180 70 C182 112,140 146,100 172 Z" fill="url(#hgrad)"/>
+<path d="M100 160 C66 138,32 108,33 72 C34 50,52 38,68 40 C82 42,93 52,100 66 C107 52,118 42,132 40 C148 38,166 50,167 72 C168 108,134 138,100 160 Z" fill="none" stroke="#F3DDA4" stroke-width=".9" stroke-dasharray="1.5 3" opacity=".7"/>
+<path d="M44 58 C48 44,62 38,74 42" fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round" opacity=".28"/>
+<circle cx="40" cy="74" r="2.6" fill="#fff" opacity=".35"/>
 </g>
-<path class="heart-fill" id="hfill" d="M100 168 C 44 128, 14 94, 30 58 C 45 26, 84 26, 100 58 C 116 26, 155 26, 170 58 C 186 94, 156 128, 100 168 Z"/>
-<path class="heart-line" id="hline" d="M100 168 C 44 128, 14 94, 30 58 C 45 26, 84 26, 100 58 C 116 26, 155 26, 170 58 C 186 94, 156 128, 100 168 C 96 165, 93 162, 90 160"/>
+<path class="heart-line" id="hline" d="M100 172 C60 146,18 112,20 70 C22 42,44 26,66 28 C82 30,94 40,100 54 C106 40,118 30,134 28 C156 26,178 42,180 70 C182 112,140 146,100 172"/>
+<g class="arrow" id="arrow">
+<line x1="-150" y1="0" x2="126" y2="0" stroke="url(#agold)" stroke-width="2.6"/>
+<path class="tip" d="M148 0 C140 -4,132 -9,124 -10 C127 -4,127 4,124 10 C132 9,140 4,148 0 Z"/>
+<path class="flet" d="M-150 0 C-160 -4,-172 -14,-178 -16 C-172 -8,-168 -4,-158 0 Z M-150 0 C-160 4,-172 14,-178 16 C-172 8,-168 4,-158 0 Z M-138 0 C-148 -4,-160 -14,-166 -16 C-160 -8,-156 -4,-146 0 Z M-138 0 C-148 4,-160 14,-166 16 C-160 8,-156 4,-146 0 Z"/>
+</g>
 </g>
 </svg>
 <p class="display caption" id="cap">Be struck</p>
@@ -270,6 +281,7 @@ h2.display{margin-bottom:34px;font-size:40px}
     ar.style.opacity=p<0.55?0:1;
     var hit=clamp((p-0.8)/0.12);
     hf.style.opacity=hit;
+    var sp=document.getElementById('spark');sp.style.opacity=hit;sp.setAttribute('transform','translate(100 100) scale('+(0.7+0.3*hit)+') translate(-100 -100)');
     var bump=Math.sin(Math.PI*clamp((p-0.8)/0.1))*0.08;
     hb.setAttribute('transform','translate(100 100) scale('+(1+bump)+') translate(-100 -100)');
     cap.classList.toggle('on',p>0.88);
