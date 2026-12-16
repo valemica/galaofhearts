@@ -92,6 +92,10 @@ footer .marquee span{font-size:clamp(40px,7vw,96px)}
 .cupid .heart-line{fill:none;stroke:var(--ink);stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
 .cupid .arrow line{stroke-linecap:round}
 .cupid .arrow .tip{fill:#C8A766;stroke:#6E5224;stroke-width:.8}
+.cupid .arrow .tipf{fill:none;stroke:#C8A766;stroke-width:.8;stroke-linecap:round}
+.cupid .arrow .band rect{fill:#C8A766}
+.cupid .orn .fil{fill:none;stroke:#C8A766;stroke-width:1;stroke-linecap:round;opacity:.85}
+.cupid .orn .leaf{fill:#C8A766;opacity:.9}
 .cupid .arrow .flet{fill:#3a050d;stroke:#C8A766;stroke-width:.7;stroke-linejoin:round}
 .cupid svg{filter:drop-shadow(0 18px 40px rgba(0,0,0,.6)) drop-shadow(0 0 30px rgba(120,8,26,.35))}
 .cupid .caption{margin-top:40px;font-size:clamp(22px,3vw,34px);opacity:0;transition:opacity .6s}
@@ -185,17 +189,31 @@ h2.display{margin-bottom:34px;font-size:40px}
 <defs>
 <radialGradient id="hgrad" cx=".35" cy=".28" r=".85"><stop offset="0" stop-color="#9E1328"/><stop offset=".5" stop-color="#5E0815"/><stop offset="1" stop-color="#240207"/></radialGradient><linearGradient id="hsheen" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F7E8C6" stop-opacity=".16"/><stop offset=".3" stop-color="#F7E8C6" stop-opacity="0"/></linearGradient>
 <linearGradient id="agold" gradientUnits="userSpaceOnUse" x1="-150" y1="0" x2="130" y2="0"><stop offset="0" stop-color="#6E5224"/><stop offset=".5" stop-color="#C8A766"/><stop offset="1" stop-color="#8A6A32"/></linearGradient>
+<radialGradient id="ruby" cx=".35" cy=".3" r=".8"><stop offset="0" stop-color="#d23a52"/><stop offset=".5" stop-color="#7a0b1c"/><stop offset="1" stop-color="#2a0308"/></radialGradient>
 </defs>
 <g id="hb">
 <g id="hfill" style="opacity:0">
 <path d="M100 172 C60 146,18 112,20 70 C22 42,44 26,66 28 C82 30,94 40,100 54 C106 40,118 30,134 28 C156 26,178 42,180 70 C182 112,140 146,100 172 Z" fill="url(#hgrad)"/>
 <path d="M100 172 C60 146,18 112,20 70 C22 42,44 26,66 28 C82 30,94 40,100 54 C106 40,118 30,134 28 C156 26,178 42,180 70 C182 112,140 146,100 172 Z" fill="url(#hsheen)"/>
-<path d="M100 160 C66 138,32 108,33 72 C34 50,52 38,68 40 C82 42,93 52,100 66 C107 52,118 42,132 40 C148 38,166 50,167 72 C168 108,134 138,100 160 Z" fill="none" stroke="#B8924A" stroke-width=".6" opacity=".35"/>
+<g class="orn">
+<path d="M100 172 C60 146,18 112,20 70 C22 42,44 26,66 28 C82 30,94 40,100 54 C106 40,118 30,134 28 C156 26,178 42,180 70 C182 112,140 146,100 172 Z" transform="translate(100 102) scale(1.07) translate(-100 -102)" fill="none" stroke="#8A6A32" stroke-width=".7"/>
+<path d="M100 160 C66 138,32 108,33 72 C34 50,52 38,68 40 C82 42,93 52,100 66 C107 52,118 42,132 40 C148 38,166 50,167 72 C168 108,134 138,100 160 Z" fill="none" stroke="#C8A766" stroke-width="2" stroke-linecap="round" stroke-dasharray="0 5.2" opacity=".75"/>
+<path class="fil" d="M100 72 C92 62,76 58,68 66 C62 72,66 82,74 80 C80 78,78 70,72 72 M100 148 C88 138,64 120,56 100 C52 88,60 80,68 84 C74 88,70 96,64 94 M46 76 C44 94,50 112,64 126 M52 62 C58 54,68 52,74 56 M84 126 C78 118,80 108,90 108 C96 108,96 116,90 116"/><path class="fil" transform="translate(200 0) scale(-1 1)" d="M100 72 C92 62,76 58,68 66 C62 72,66 82,74 80 C80 78,78 70,72 72 M100 148 C88 138,64 120,56 100 C52 88,60 80,68 84 C74 88,70 96,64 94 M46 76 C44 94,50 112,64 126 M52 62 C58 54,68 52,74 56 M84 126 C78 118,80 108,90 108 C96 108,96 116,90 116"/>
+<path class="leaf" d="M76 104 C84 94,96 96,100 104 C92 108,82 110,76 104 Z"/><path class="leaf" transform="translate(200 0) scale(-1 1)" d="M76 104 C84 94,96 96,100 104 C92 108,82 110,76 104 Z"/>
+<circle cx="100" cy="104" r="11" fill="none" stroke="#C8A766" stroke-width="1"/>
+<circle cx="100" cy="104" r="7.5" fill="url(#ruby)" stroke="#8A6A32" stroke-width=".6"/>
+<path d="M100 36 C105 43,105 50,100 56 C95 50,95 43,100 36 Z" class="leaf"/>
+<path class="fil" d="M100 54 C92 50,86 42,92 38 C96 36,98 42,94 44 M100 54 C108 50,114 42,108 38 C104 36,102 42,106 44"/>
+<circle cx="100" cy="32" r="2.4" fill="#C8A766"/>
+<line x1="100" y1="172" x2="100" y2="182" stroke="#8A6A32" stroke-width=".8"/>
+<path class="leaf" d="M100 182 C105 188,105 194,100 197 C95 194,95 188,100 182 Z"/>
+</g>
 </g>
 <path class="heart-line" id="hline" d="M100 172 C60 146,18 112,20 70 C22 42,44 26,66 28 C82 30,94 40,100 54 C106 40,118 30,134 28 C156 26,178 42,180 70 C182 112,140 146,100 172"/>
 <g class="arrow" id="arrow">
 <line x1="-150" y1="0" x2="126" y2="0" stroke="url(#agold)" stroke-width="2.6"/>
-<path class="tip" d="M148 0 C140 -4,132 -9,124 -10 C127 -4,127 4,124 10 C132 9,140 4,148 0 Z"/>
+<path class="tip" d="M152 0 C142 -3,134 -9,124 -12 C128 -6,129 -2,126 0 C129 2,128 6,124 12 C134 9,142 3,152 0 Z"/><path class="tipf" d="M124 -12 C118 -14,114 -10,118 -7 M124 12 C118 14,114 10,118 7 M140 0 L130 0"/><g class="band"><rect x="112" y="-2.6" width="4" height="5.2" rx="1"/><rect x="-120" y="-2.6" width="4" height="5.2" rx="1"/><rect x="-128" y="-2.6" width="3" height="5.2" rx="1"/></g>
+<path class="tipf" d="M-150 0 L-176 -14 M-150 0 L-176 14 M-160 -5 L-170 -2 M-160 5 L-170 2 M-146 -5 L-156 -2 M-146 5 L-156 2"/>
 <path class="flet" d="M-150 0 C-160 -4,-172 -14,-178 -16 C-172 -8,-168 -4,-158 0 Z M-150 0 C-160 4,-172 14,-178 16 C-172 8,-168 4,-158 0 Z M-138 0 C-148 -4,-160 -14,-166 -16 C-160 -8,-156 -4,-146 0 Z M-138 0 C-148 4,-160 14,-166 16 C-160 8,-156 4,-146 0 Z"/>
 </g>
 </g>
