@@ -1,0 +1,227 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dress code · Valentine's Gala</title>
+<meta name="description" content="Valentine's Gala. Saturday, February 13, 2027, Richmond. Dinner, dancing, live art and performance. 19+.">
+<meta property="og:title" content="Valentine's Gala · February 13, 2027">
+<meta property="og:description" content="Dinner, dancing, live art and performance in Richmond. Tickets from $55.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath fill='%23C3142E' d='M12 21s-8-5.2-8-11a4.5 4.5 0 0 1 8-2.8A4.5 4.5 0 0 1 20 10c0 5.8-8 11-8 11z'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500&family=Karla:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#120608;--ink:#E8D5BF;--accent:#C3142E;--line:rgba(232,213,191,.2)}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 16px/1.6 Karla,system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+a{color:inherit}
+::selection{background:var(--accent);color:var(--ink)}
+.display{font-family:Cinzel,Georgia,serif;font-weight:400;text-transform:uppercase;letter-spacing:.01em;line-height:1.02}
+.small{font-size:12px;letter-spacing:.12em;text-transform:uppercase}
+.rule-list{display:flex;align-items:center;gap:0;margin:0;padding:0;list-style:none}
+.rule-list li+li{border-left:1px solid var(--line);margin-left:10px;padding-left:10px}
+.rule-list a{text-decoration:none}
+
+/* top bar */
+.top{position:fixed;inset:0 0 auto 0;z-index:10;background:linear-gradient(var(--bg) 40%,transparent);display:grid;grid-template-columns:1fr auto 1fr;align-items:start;padding:24px 28px;pointer-events:none}
+.top>*{pointer-events:auto}
+.top .right{justify-self:end}
+.progress{position:fixed;top:0;right:0;width:6px;height:0;background:var(--accent);z-index:11}
+
+/* hero */
+.hero{background:radial-gradient(ellipse 60% 50% at 50% 45%,rgba(150,10,32,.45),transparent 70%);min-height:100vh;min-height:100svh;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:120px 24px 160px;position:relative}
+.hero h1{margin:0;text-shadow:0 0 40px rgba(195,20,46,.35);font-size:clamp(40px,7.2vw,104px)}
+.hero h1 .line{display:block;overflow:hidden}
+.hero h1 .w{display:inline-block;transform:translateY(110%);animation:rise .9s cubic-bezier(.2,.7,.2,1) forwards}
+@keyframes rise{to{transform:none}}
+.hero .meta{margin-top:36px;flex-wrap:wrap;justify-content:center;row-gap:8px}
+.badge{position:absolute;bottom:40px;left:50%;width:150px;height:150px;margin-left:-75px;display:block;text-decoration:none}
+.badge svg{width:100%;height:100%;animation:spin 18s linear infinite}
+.badge span{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;font-size:12px;letter-spacing:.14em;text-transform:uppercase}
+@keyframes spin{to{transform:rotate(360deg)}}
+
+/* marquee */
+.marquee{border-top:1px solid var(--line);border-bottom:1px solid var(--line);overflow:hidden;white-space:nowrap;padding:18px 0}
+.marquee .track{display:inline-flex;animation:slide 40s linear infinite}
+.marquee span{font-family:Cinzel,Georgia,serif;text-transform:uppercase;font-size:clamp(22px,3vw,34px);padding:0 28px}
+.marquee span::after{content:"♥";color:var(--accent);font-size:.5em;vertical-align:middle;margin-left:56px}
+@keyframes slide{to{transform:translateX(-50%)}}
+
+/* sections */
+.wrap{max-width:1180px;margin:0 auto;padding:0 28px}
+section.wrap{padding:140px 28px 0}
+.intro{max-width:760px;margin:0 auto;text-align:center;font-size:clamp(20px,2.2vw,26px);line-height:1.45}
+h2.display{margin:0 0 56px;text-align:center;font-size:clamp(36px,5.4vw,72px)}
+
+/* reserve */
+.reserve{display:grid;grid-template-columns:1.3fr 1fr;gap:56px;align-items:start}
+.row{display:flex;justify-content:space-between;align-items:center;gap:16px;padding:26px 0;border-top:1px solid var(--line);width:100%;background:none;border-left:0;border-right:0;border-bottom:0;color:var(--ink);font:inherit;text-align:left}
+.rows .row:last-child{border-bottom:1px solid var(--line)}
+.row .name{font-family:Cinzel,Georgia,serif;text-transform:uppercase;font-size:clamp(20px,2.2vw,28px);line-height:1.1}
+.row .price{font-size:18px;white-space:nowrap;display:flex;align-items:center;gap:14px}
+button.row{cursor:pointer}
+.dot{width:22px;height:22px;border:1px solid var(--line);border-radius:50%;display:inline-block;position:relative}
+button.row[aria-pressed="true"] .dot::after{content:"";position:absolute;inset:4px;border-radius:50%;background:var(--accent)}
+.summary{border:1px solid var(--line);background:linear-gradient(180deg,rgba(120,8,26,.22),transparent);padding:36px;display:flex;flex-direction:column;gap:18px;position:sticky;top:96px}
+.summary .total{color:#fff4e6;font-family:Cinzel,Georgia,serif;font-size:72px;line-height:1}
+.summary .label{font-family:Cinzel,Georgia,serif;text-transform:uppercase;font-size:20px;line-height:1.25}
+.cta{display:flex;align-items:center;justify-content:center;min-height:58px;background:var(--accent);color:var(--ink);text-decoration:none;font-size:13px;letter-spacing:.18em;text-transform:uppercase;font-weight:600;transition:opacity .2s}
+.cta:hover{opacity:.85}
+
+/* policies */
+.policies{display:grid;grid-template-columns:repeat(4,1fr);gap:40px;border-top:1px solid var(--line);padding-top:40px}
+.policies h3{margin:0 0 10px;font-size:12px;letter-spacing:.14em;text-transform:uppercase;font-weight:600}
+.policies p{margin:0;font-size:15px}
+details{margin-top:12px;font-size:14px}
+summary{cursor:pointer;text-decoration:underline}
+table{margin-top:8px;border-collapse:collapse}
+td,th{padding:4px 14px 4px 0;text-align:left;font-weight:400}
+
+/* footer */
+footer{margin-top:160px}
+footer .marquee span{font-size:clamp(40px,7vw,96px)}
+.foot{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;padding:28px}
+
+/* cupid scroll scene */
+.cupid{height:260vh;position:relative}
+.cupid .stage{position:sticky;top:0;height:100vh;height:100svh;display:flex;flex-direction:column;align-items:center;justify-content:center;overflow:hidden}
+.cupid svg{width:min(70vw,440px);height:auto;overflow:visible}
+.cupid .heart-line{fill:none;stroke:var(--ink);stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round}
+.cupid .heart-fill{fill:var(--accent);opacity:0}
+.cupid .arrow line{stroke:var(--ink);stroke-width:2.2;stroke-linecap:round}
+.cupid .arrow path{fill:none;stroke:var(--ink);stroke-width:2;stroke-linejoin:round;stroke-linecap:round}
+.cupid .arrow .tip{fill:var(--ink);stroke:none}
+.cupid .caption{margin-top:40px;font-size:clamp(22px,3vw,34px);opacity:0;transition:opacity .6s}
+.cupid .caption.on{opacity:1}
+
+.reveal{opacity:0;transform:translateY(24px);transition:opacity .9s ease,transform .9s ease}
+.reveal.in{opacity:1;transform:none}
+
+@media (max-width:820px){
+.top{grid-template-columns:1fr auto;padding:18px 20px}
+.top .mid{display:none}
+.reserve{grid-template-columns:1fr;gap:40px}
+.summary{position:static}
+.policies{grid-template-columns:1fr 1fr}
+.badge{width:120px;height:120px;margin-left:-60px}
+}
+@media (max-width:520px){.policies{grid-template-columns:1fr}}
+@media (prefers-reduced-motion:reduce){
+.cupid{height:auto}.cupid .stage{position:static;padding:120px 0}
+.hero h1 .w{animation:none;transform:none}.badge svg,.marquee .track{animation:none}.reveal{opacity:1;transform:none;transition:none}html{scroll-behavior:auto}
+}
+</style>
+<style>
+.dc{max-width:1080px;margin:0 auto;padding:150px 28px 0;text-align:center}
+.dc h1{margin:0 0 28px;font-size:clamp(44px,8vw,112px);text-shadow:0 0 40px rgba(195,20,46,.35)}
+.dc .lede{font-size:clamp(19px,2.1vw,25px);line-height:1.55;max-width:680px;margin:0 auto}
+.mask{width:min(78vw,420px);height:auto;margin:56px auto 0;display:block;overflow:visible}
+.mask .m{fill:none;stroke:var(--ink);stroke-width:1.6;stroke-linejoin:round;stroke-linecap:round}
+.mask .f{fill:var(--accent)}
+.mask .g{fill:none;stroke:#C9A86A;stroke-width:1.2;stroke-linecap:round}
+.mask .draw{stroke-dasharray:1;stroke-dashoffset:1;animation:draw 2.4s .3s cubic-bezier(.4,0,.2,1) forwards}
+@keyframes draw{to{stroke-dashoffset:0}}
+.scale{display:grid;grid-template-columns:1fr 1fr;margin:96px auto 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line);max-width:860px;text-align:left}
+.scale div{padding:34px 30px}
+.scale div+div{border-left:1px solid var(--line)}
+.scale b{display:block;font-family:Cinzel,Georgia,serif;font-weight:400;font-size:clamp(24px,2.8vw,34px);text-transform:uppercase;margin-bottom:10px}
+.scale p{margin:0;font-size:17px}
+.looks{display:grid;grid-template-columns:1fr 1fr;gap:56px;margin-top:130px;text-align:left}
+.looks h2{font-family:Cinzel,Georgia,serif;font-weight:400;text-transform:uppercase;font-size:clamp(32px,4.4vw,56px);margin:0 0 8px;line-height:1}
+.era{border-top:1px solid var(--line);padding:24px 0}
+.era:last-of-type{border-bottom:1px solid var(--line)}
+.era h3{margin:0 0 10px;font-size:12px;letter-spacing:.14em;text-transform:uppercase;font-weight:600;color:#C9A86A}
+.era p{margin:0;font-size:17px;line-height:1.6}
+.pin{display:inline-block;margin-top:22px;font-size:12px;letter-spacing:.14em;text-transform:uppercase;text-decoration:none;border-bottom:1px solid var(--accent);padding-bottom:3px}
+.notes{display:grid;grid-template-columns:repeat(3,1fr);gap:40px;margin-top:120px;border-top:1px solid var(--line);padding-top:40px;text-align:left}
+.notes h3{margin:0 0 10px;font-size:12px;letter-spacing:.14em;text-transform:uppercase;font-weight:600}
+.notes p{margin:0;font-size:15px}
+.swatches{display:flex;gap:8px;margin-top:12px}
+.swatches i{width:26px;height:26px;border-radius:50%;border:1px solid var(--line);display:block}
+.links{margin-top:96px;display:flex;justify-content:center;gap:16px;flex-wrap:wrap}
+.ghost{display:inline-flex;align-items:center;justify-content:center;min-height:54px;padding:0 30px;border:1px solid var(--line);text-decoration:none;font-size:13px;letter-spacing:.18em;text-transform:uppercase}
+.ghost.solid{background:var(--accent);border-color:var(--accent)}
+@media (max-width:820px){
+.top li{white-space:nowrap}
+.top .m-hide{display:none}
+.progress{width:3px}
+.foot{flex-direction:column;align-items:flex-start;padding:24px 20px}
+footer{margin-top:110px}
+.dc{padding:112px 22px 0}
+.dc h1{font-size:clamp(40px,12vw,56px);margin-bottom:22px}
+.dc .lede{font-size:18px}
+.mask{margin-top:40px}
+.scale{grid-template-columns:1fr;margin-top:64px}
+.scale div{padding:26px 4px}
+.scale div+div{border-left:0;border-top:1px solid var(--line)}
+.looks{grid-template-columns:1fr;gap:72px;margin-top:88px}
+.era p,.scale p{font-size:16px}
+.notes{grid-template-columns:1fr;gap:28px;margin-top:80px}
+.links{flex-direction:column;align-items:stretch;max-width:320px;margin:64px auto 0;gap:12px}
+}
+@media (prefers-reduced-motion:reduce){.mask .draw{animation:none;stroke-dashoffset:0}}
+</style>
+</head>
+<body>
+<div class="progress" id="progress"></div>
+<header class="top small">
+<ul class="rule-list"><li><a href="index.html">Gala</a></li><li><a href="index.html#reserve">Tickets</a></li></ul>
+<ul class="rule-list mid"><li><a href="index.html#programme">Programme</a></li><li><a href="index.html#reserve">Tickets</a></li><li><a href="dresscode.html" aria-current="page">Dress code</a></li><li><a href="about.html">About</a></li></ul>
+<a class="right" href="index.html" style="text-decoration:none">Valentine's Gala</a>
+</header>
+<main class="dc">
+<p class="small" style="margin:0 0 20px">Dress code</p>
+<h1 class="display">Masquerade</h1>
+<p class="lede">With a touch of 1920s and 1950s glamour. Keep it simple or go all out, either way you'll fit right in. We only ask one thing: dress up.</p>
+
+<svg class="mask" viewBox="0 0 420 200" aria-hidden="true">
+<path class="g draw" pathLength="1" d="M210 58 C 190 20, 150 6, 118 24 M210 58 C 230 20, 270 6, 302 24 M118 24 C 100 0, 74 4, 70 22 M302 24 C 320 0, 346 4, 350 22"/>
+<path class="m draw" pathLength="1" d="M210 70 C 182 52, 130 40, 78 58 C 46 70, 28 92, 34 118 C 42 150, 92 162, 132 150 C 162 141, 186 124, 210 122 C 234 124, 258 141, 288 150 C 328 162, 378 150, 386 118 C 392 92, 374 70, 342 58 C 290 40, 238 52, 210 70 Z"/>
+<path class="f" d="M100 98 C 112 84, 150 82, 168 98 C 154 112, 116 114, 100 98 Z M252 98 C 270 82, 308 84, 320 98 C 304 114, 266 112, 252 98 Z" opacity=".95"/>
+<path class="g draw" pathLength="1" d="M34 118 C 18 130, 8 150, 14 172 M386 118 C 402 130, 412 150, 406 172"/>
+<circle cx="210" cy="96" r="3.2" fill="#C9A86A"/>
+</svg>
+
+<div class="scale">
+<div><b>Simple</b><p>A little black dress or a sharp dark suit, a strand of pearls or a bow tie, and a mask. That's all it takes.</p></div>
+<div><b>Extremely fancy</b><p>Beading, fringe, feathers, satin gloves, a velvet dinner jacket, the works. There's no such thing as overdressed tonight.</p></div>
+</div>
+
+<div class="looks">
+<div>
+<h2>Her</h2>
+<div class="era"><h3>1920s</h3><p>Beaded or fringed flapper dresses, a dropped waist, feathered or jewelled headbands, long pearls, finger waves and T-strap heels.</p></div>
+<div class="era"><h3>1950s</h3><p>Fitted bodices with full or pencil skirts, off-the-shoulder necklines, satin gloves, a bold red lip, pin curls and kitten heels.</p></div>
+<div class="era"><h3>Mask</h3><p>Lace, filigree or feathered. On a stick or tied with ribbon.</p></div>
+<a class="pin" href="https://pin.it/6WGwQrQtt" target="_blank" rel="noopener">See her inspiration on Pinterest</a>
+</div>
+<div>
+<h2>Him</h2>
+<div class="era"><h3>1920s</h3><p>Three-piece suits, pinstripe or tweed, suspenders, a bow tie or slim tie, a pocket square, slicked-back hair and polished oxfords.</p></div>
+<div class="era"><h3>1950s</h3><p>A black or ivory dinner jacket, crisp white shirt, bow tie or skinny tie, a clean side part and loafers or brogues.</p></div>
+<div class="era"><h3>Mask</h3><p>Simple black, gold or metallic. A half mask works best with a tie.</p></div>
+<a class="pin" href="https://pin.it/3vwEJGztj" target="_blank" rel="noopener">See his inspiration on Pinterest</a>
+</div>
+</div>
+
+<div class="notes">
+<div><h3>Bring a mask</h3><p>It's a masquerade. Wear it all night or just for the photo booth.</p></div>
+<div><h3>The palette</h3><p>Not required, but the room will be red velvet and roses.</p><div class="swatches"><i style="background:#C3142E"></i><i style="background:#0b0b0b"></i><i style="background:#C9A86A"></i><i style="background:#EFE4D2"></i></div></div>
+<div><h3>Please skip</h3><p>Hoodies, athleisure, ripped jeans and running shoes. Dress up to an extent and you're perfect.</p></div>
+</div>
+
+<div class="links">
+<a class="ghost solid" href="index.html#reserve">Reserve</a>
+<a class="ghost" href="index.html">Back to the gala</a>
+</div>
+</main>
+<footer>
+<div class="foot small" style="border-top:1px solid var(--line)"><span>Valentine's Gala · Feb 13, 2027</span><a href="mailto:sidequestsbc@gmail.com" style="text-decoration:none">sidequestsbc@gmail.com</a></div>
+</footer>
+<script>
+(function(){var p=document.getElementById('progress');window.addEventListener('scroll',function(){var h=document.documentElement,m=h.scrollHeight-h.clientHeight;p.style.height=(m>0?h.scrollTop/m*100:0)+'%';},{passive:true});})();
+</script>
+</body>
+</html>
