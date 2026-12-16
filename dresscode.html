@@ -12,7 +12,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500&family=Karla:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
-:root{--bg:#120608;--ink:#E8D5BF;--accent:#C3142E;--line:rgba(232,213,191,.2)}
+:root{--bg:#EFE4D2;--ink:#1E070B;--accent:#C3142E;--line:rgba(30,7,11,.18);--gold:#9C7633}
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
 body{margin:0;background:var(--bg);color:var(--ink);font:400 16px/1.6 Karla,system-ui,sans-serif;-webkit-font-smoothing:antialiased}
@@ -115,18 +115,18 @@ footer .marquee span{font-size:clamp(40px,7vw,96px)}
 </style>
 <style>
 .dc{max-width:1080px;margin:0 auto;padding:150px 28px 0;text-align:center}
-.dc h1{margin:0 0 28px;font-size:clamp(44px,8vw,112px);text-shadow:0 0 40px rgba(195,20,46,.35)}
+.dc h1{margin:0 0 28px;font-size:clamp(44px,8vw,112px);text-shadow:0 0 40px rgba(195,20,46,.18)}
 .dc .lede{font-size:clamp(19px,2.1vw,25px);line-height:1.55;max-width:680px;margin:0 auto}
 .mask{width:min(88vw,540px);height:auto;margin:40px auto 0;display:block;overflow:visible}
 .mask .m{fill:none;stroke:var(--ink);stroke-width:1.8;stroke-linejoin:round;stroke-linecap:round}
 .mask .body{fill:url(#mg)}
-.mask .g{fill:none;stroke:#C9A86A;stroke-width:1.2;stroke-linecap:round;stroke-linejoin:round}
+.mask .g{fill:none;stroke:var(--gold);stroke-width:1.2;stroke-linecap:round;stroke-linejoin:round}
 .mask .g.thin{stroke-width:.8}
 .mask .r{fill:none;stroke:var(--accent);stroke-width:1.6;stroke-linecap:round}
-.mask .fv{fill:rgba(201,168,106,.07);stroke:#C9A86A;stroke-width:.8}
+.mask .fv{fill:rgba(201,168,106,.07);stroke:var(--gold);stroke-width:.8}
 .mask .gb{fill:none;stroke:rgba(201,168,106,.55);stroke-width:.7;stroke-linecap:round}
 .mask .eye{fill:var(--accent)}
-.mask .beads{fill:#C9A86A}
+.mask .beads{fill:var(--gold)}
 .mask .draw{stroke-dasharray:1;stroke-dashoffset:1;animation:draw 2.4s .3s cubic-bezier(.4,0,.2,1) forwards}
 .mask .fade{opacity:0;animation:fadeIn 1.2s ease forwards}
 @keyframes fadeIn{to{opacity:1}}
@@ -136,19 +136,19 @@ footer .marquee span{font-size:clamp(40px,7vw,96px)}
 .scale div+div{border-left:1px solid var(--line)}
 .scale b{display:block;font-family:Cinzel,Georgia,serif;font-weight:400;font-size:clamp(24px,2.8vw,34px);text-transform:uppercase;margin-bottom:10px}
 .scale p{margin:0;font-size:17px}
-.scale h3{margin:34px 0 10px;font-family:Cinzel,Georgia,serif;font-size:clamp(24px,2.6vw,30px);font-weight:500;letter-spacing:.04em;line-height:1;color:#C9A86A;display:flex;align-items:center;gap:14px}
+.scale h3{margin:34px 0 10px;font-family:Cinzel,Georgia,serif;font-size:clamp(24px,2.6vw,30px);font-weight:500;letter-spacing:.04em;line-height:1;color:var(--gold);display:flex;align-items:center;gap:14px}
 .scale h3::after{content:"";flex:1;height:1px;background:linear-gradient(90deg,rgba(201,168,106,.5),transparent)}
 .looks{display:grid;grid-template-columns:1fr 1fr;gap:56px;margin-top:130px;text-align:left}
 .looks h2{font-family:Cinzel,Georgia,serif;font-weight:400;text-transform:uppercase;font-size:clamp(32px,4.4vw,56px);margin:0 0 8px;line-height:1}
 .era{border-top:1px solid var(--line);padding:24px 0}
 .era:last-of-type{border-bottom:1px solid var(--line)}
-.era h3{margin:0 0 10px;font-size:12px;letter-spacing:.14em;text-transform:uppercase;font-weight:600;color:#C9A86A}
+.era h3{margin:0 0 10px;font-size:12px;letter-spacing:.14em;text-transform:uppercase;font-weight:600;color:var(--gold)}
 .era p{margin:0;font-size:17px;line-height:1.6}
 .pin{display:inline-block;margin-top:22px;font-size:12px;letter-spacing:.14em;text-transform:uppercase;text-decoration:none;border-bottom:1px solid var(--accent);padding-bottom:3px}
-.thrift{margin:72px auto 0;max-width:760px;padding:56px 40px;border:1px solid var(--line);background:linear-gradient(180deg,rgba(120,8,26,.22),transparent)}
+.thrift{margin:72px auto 0;max-width:760px;padding:56px 40px;border:1px solid var(--line);background:linear-gradient(180deg,rgba(195,20,46,.10),transparent)}
 .thrift h2{font-family:Cinzel,Georgia,serif;font-weight:400;text-transform:uppercase;font-size:clamp(32px,4.4vw,56px);margin:0 0 20px;line-height:1}
 .thrift p{margin:0;font-size:clamp(17px,1.8vw,20px);line-height:1.6}
-.thrift b{font-weight:600;color:#fff4e6}
+.thrift b{font-weight:700;color:var(--ink)}
 .thrift ul{list-style:none;padding:0;margin:28px 0 0;display:flex;justify-content:center;flex-wrap:wrap;gap:10px 0}
 .thrift li+li{border-left:1px solid var(--line);margin-left:14px;padding-left:14px}
 .inspo{margin:8px 0 44px;text-align:center}
@@ -158,15 +158,15 @@ footer .marquee span{font-size:clamp(40px,7vw,96px)}
 .inspo-btns .ghost{min-width:220px}
 .eras{display:grid;grid-template-columns:1fr 1fr;gap:24px;margin:96px auto 0;text-align:left}
 .eracard{border:1px solid var(--line);padding:40px 36px;background:linear-gradient(180deg,rgba(120,8,26,.18),transparent 70%)}
-.eracard>span{color:#C9A86A}
+.eracard>span{color:var(--gold)}
 .eracard h2{font-family:Cinzel,Georgia,serif;font-weight:400;text-transform:uppercase;font-size:clamp(26px,3vw,38px);line-height:1.05;margin:14px 0 18px}
 .eracard p{margin:0;font-size:17px;line-height:1.6}
-.eracard .kw{margin-top:22px;color:#C9A86A;line-height:1.8}
+.eracard .kw{margin-top:22px;color:var(--gold);line-height:1.8}
 h2.sec{font-family:Cinzel,Georgia,serif;font-weight:400;text-transform:uppercase;font-size:clamp(30px,4vw,52px);line-height:1;margin:120px 0 40px}
 .dc .scale{margin-top:0}
 .touch{display:grid;grid-template-columns:160px 1fr 1fr;text-align:left;border-top:1px solid var(--line)}
 .touch>div{padding:22px 18px;border-bottom:1px solid var(--line);font-size:16px;line-height:1.6}
-.touch .th{color:#C9A86A;padding-top:18px;padding-bottom:18px;font-family:Cinzel,Georgia,serif;font-size:clamp(22px,2.4vw,28px);letter-spacing:.04em;text-transform:none;font-weight:500}
+.touch .th{color:var(--gold);padding-top:18px;padding-bottom:18px;font-family:Cinzel,Georgia,serif;font-size:clamp(22px,2.4vw,28px);letter-spacing:.04em;text-transform:none;font-weight:500}
 .touch .rh{font-weight:600;padding-left:0}
 .tip{max-width:640px;margin:28px auto 0;font-size:16px;font-style:italic;opacity:.85}
 .masks{display:grid;grid-template-columns:repeat(4,1fr);border-top:1px solid var(--line);border-bottom:1px solid var(--line);text-align:left}
@@ -187,7 +187,7 @@ h2.sec{font-family:Cinzel,Georgia,serif;font-weight:400;text-transform:uppercase
 .swatches i{width:26px;height:26px;border-radius:50%;border:1px solid var(--line);display:block}
 .links{margin-top:96px;display:flex;justify-content:center;gap:16px;flex-wrap:wrap}
 .ghost{display:inline-flex;align-items:center;justify-content:center;min-height:54px;padding:0 30px;border:1px solid var(--line);text-decoration:none;font-size:13px;letter-spacing:.18em;text-transform:uppercase}
-.ghost.solid{background:var(--accent);border-color:var(--accent)}
+.ghost.solid{background:var(--accent);border-color:var(--accent);color:#F6EDE0}
 @media (max-width:820px){
 .top li{white-space:nowrap}
 .top .m-hide{display:none}
@@ -213,7 +213,7 @@ footer{margin-top:110px}
 h2.sec{margin:88px 0 28px}
 .touch{grid-template-columns:1fr 1fr}
 .touch .th:first-child{display:none}
-.touch .rh{grid-column:1/-1;padding:22px 0 0;border-bottom:0;color:#C9A86A}
+.touch .rh{grid-column:1/-1;padding:22px 0 0;border-bottom:0;color:var(--gold)}
 .touch>div{padding:10px 12px 20px 0;font-size:15px}
 .touch .th{padding:12px 0}
 .masks{grid-template-columns:1fr 1fr}
@@ -279,11 +279,11 @@ h2.sec{margin:88px 0 28px}
 <path class="g draw" pathLength="1" style="animation-delay:.9s" d="M 340.0 110.0 C 320.0 84.0 266.0 82.0 238.0 107.0 C 264.0 132.0 314.0 134.0 340.0 110.0 Z"/>
 <path class="g thin draw" pathLength="1" style="animation-delay:1.5s" d="M97.1 101.5 L95.3 92.5 M111.5 96.1 L110.9 87.1 M127.8 94.0 L128.3 85.0 M144.5 95.2 L146.3 86.2 M160.4 99.8 L163.4 90.8  M 322.9 101.5 L 324.7 92.5 M 308.5 96.1 L 309.1 87.1 M 292.2 94.0 L 291.7 85.0 M 275.5 95.2 L 273.7 86.2 M 259.6 99.8 L 256.6 90.8"/>
 <g class="beads fade" style="animation-delay:1.7s"><circle cx="51.0" cy="115.1" r="2.3"/><circle cx="56.5" cy="125.9" r="2.3"/><circle cx="63.5" cy="135.7" r="2.3"/><circle cx="72.0" cy="144.6" r="2.3"/><circle cx="81.8" cy="152.2" r="2.3"/><circle cx="92.8" cy="158.4" r="2.3"/><circle cx="104.9" cy="163.1" r="2.3"/><circle cx="118.0" cy="166.0" r="2.3"/><circle cx="142.3" cy="166.6" r="2.3"/><circle cx="152.0" cy="165.3" r="2.3"/><circle cx="160.9" cy="163.5" r="2.3"/><circle cx="169.2" cy="161.1" r="2.3"/><circle cx="176.7" cy="158.5" r="2.3"/><circle cx="183.5" cy="155.8" r="2.3"/><circle cx="189.5" cy="153.0" r="2.3"/><circle cx="194.8" cy="150.5" r="2.3"/><circle cx="369.0" cy="115.1" r="2.3"/><circle cx="363.5" cy="125.9" r="2.3"/><circle cx="356.5" cy="135.7" r="2.3"/><circle cx="348.0" cy="144.6" r="2.3"/><circle cx="338.2" cy="152.2" r="2.3"/><circle cx="327.2" cy="158.4" r="2.3"/><circle cx="315.1" cy="163.1" r="2.3"/><circle cx="302.0" cy="166.0" r="2.3"/><circle cx="277.7" cy="166.6" r="2.3"/><circle cx="268.0" cy="165.3" r="2.3"/><circle cx="259.1" cy="163.5" r="2.3"/><circle cx="250.8" cy="161.1" r="2.3"/><circle cx="243.3" cy="158.5" r="2.3"/><circle cx="236.5" cy="155.8" r="2.3"/><circle cx="230.5" cy="153.0" r="2.3"/><circle cx="225.2" cy="150.5" r="2.3"/></g>
-<g class="fade" style="animation-delay:1.9s"><path d="M210 70 L222 86 L210 104 L198 86 Z" fill="url(#jw)" stroke="#C9A86A" stroke-width="1.4"/><path d="M204 84 L210 76 L216 84" fill="none" stroke="#ffd7dc" stroke-width=".9" opacity=".7"/><circle cx="210" cy="62" r="3" fill="#C9A86A"/><circle cx="196" cy="70" r="2" fill="#C9A86A"/><circle cx="224" cy="70" r="2" fill="#C9A86A"/><line x1="210" y1="140" x2="210" y2="152" stroke="#C9A86A" stroke-width="1"/><circle cx="210" cy="158" r="5.5" fill="#EFE4D2"/><circle cx="208" cy="156" r="1.6" fill="#fff"/></g>
+<g class="fade" style="animation-delay:1.9s"><path d="M210 70 L222 86 L210 104 L198 86 Z" fill="url(#jw)" style="stroke:var(--gold)" stroke-width="1.4"/><path d="M204 84 L210 76 L216 84" fill="none" stroke="#ffd7dc" stroke-width=".9" opacity=".7"/><circle cx="210" cy="62" r="3" style="fill:var(--gold)"/><circle cx="196" cy="70" r="2" style="fill:var(--gold)"/><circle cx="224" cy="70" r="2" style="fill:var(--gold)"/><line x1="210" y1="140" x2="210" y2="152" style="stroke:var(--gold)" stroke-width="1"/><circle cx="210" cy="158" r="5.5" fill="#EFE4D2"/><circle cx="208" cy="156" r="1.6" fill="#fff"/></g>
 </svg>
 
 <div class="thrift">
-<p class="small" style="margin:0 0 14px;color:#C9A86A">Shop smart</p>
+<p class="small" style="margin:0 0 14px;color:var(--gold)">Shop smart</p>
 <h2>Thrift it</h2>
 <p>Blazers, vests, satin and slip dresses, and costume pearls are thrift-store staples, and some of the best gala looks cost less than a drink. In Richmond, <b>RAPS Thrift</b> has clothes all under $8, and every purchase helps rescue animals.</p>
 <ul class="small"><li>8260 Granville Ave</li><li>9040 Francis Rd</li><li>8160 Cook Rd · Mama Karen's Korner</li></ul>
